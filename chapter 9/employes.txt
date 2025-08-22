@@ -1,0 +1,6 @@
+245142	Merzaki	Ahmed	Informatique
+54862	Mehdi	Moussa	Marketing
+82451	Jawad	Mohamed	Marketing
+45128	Mansour	Ali	Marketing
+965448	Madihi	Mouh	Informatique
+71548	Darif	Bachir	Informatique
